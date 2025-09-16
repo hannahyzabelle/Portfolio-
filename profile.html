@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile - My Projects</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #fef6fa; }
+    header { background: #e75480; color: white; padding: 15px; text-align: center; }
+    nav a { color: white; margin: 0 10px; text-decoration: none; }
+    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; padding: 40px; }
+    .card { background: white; border-radius: 12px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); padding: 20px; text-align: center; }
+    .card img { width: 100%; border-radius: 10px; margin-bottom: 15px; }
+    .card h3 { color: #e75480; margin-bottom: 10px; }
+    footer { text-align: center; padding: 15px; background: #eee; margin-top: 30px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Portfolio</h1>
+    <nav>
+      <a href="{{ url_for('home') }}">Home</a>
+      <a href="{{ url_for('about') }}">About</a>
+      <a href="{{ url_for('profile') }}">Profile</a>
+    </nav>
+  </header>
+
+  <section class="projects">
+    <div class="card">
+      <img src="{{ url_for('static', filename='images/project1.jpg') }}" alt="Project 1">
+      <h3>Portfolio Website</h3>
+      <p>A personal portfolio website showcasing my skills and projects with a modern design.</p>
+    </div>
+
+    <div class="card">
+      <img src="{{ url_for('static', filename='images/project2.jpg') }}" alt="Project 2">
+      <h3>E-commerce App</h3>
+      <p>An online shopping platform with user authentication, cart, and payment integration.</p>
+    </div>
+
+    <div class="card">
+      <img src="{{ url_for('static', filename='images/project3.jpg') }}" alt="Project 3">
+      <h3>Blog Platform</h3>
+      <p>A full-stack blogging application with rich-text editing and comment functionality.</p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Hans | All rights reserved.
+  </footer>
+</body>
+</html>
